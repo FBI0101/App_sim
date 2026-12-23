@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 173,
-    "versionName": "1.48.106",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.106.apk",
-    "notes": "🎎 Doramas agora acha canal de verdade: as listas do Brasil e de Portugal não tinham nenhum canal de dorama, então a busca passou a pegar também as listas públicas de Séries e Entretenimento — entram Pluto TV Dramas Coreanos, K-Drama, Rakuten Viki, AsianCrush e outros, só na categoria Doramas. Testa o sinal antes de adicionar, como sempre"
+    "versionCode": 174,
+    "versionName": "1.48.107",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.107.apk",
+    "notes": "🎎 Doramas ganhou o K-Vibe 🇧🇷: canal coreano da LG Channels Brasil, dublado em português e com legenda em português — aparece na busca de canais, na categoria Doramas. Testa o sinal antes de adicionar, como sempre; na TV, a legenda em português é escolhida sozinha"
   },
   "versoes": [
+    {
+      "versionCode": 174,
+      "versionName": "1.48.107",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.107.apk",
+      "notes": "🎎 Doramas ganhou o K-Vibe 🇧🇷: canal coreano da LG Channels Brasil, dublado em português e com legenda em português — aparece na busca de canais, na categoria Doramas. Testa o sinal antes de adicionar, como sempre; na TV, a legenda em português é escolhida sozinha",
+      "status": "teste"
+    },
     {
       "versionCode": 173,
       "versionName": "1.48.106",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.106.apk",
       "notes": "🎎 Doramas agora acha canal de verdade: as listas do Brasil e de Portugal não tinham nenhum canal de dorama, então a busca passou a pegar também as listas públicas de Séries e Entretenimento — entram Pluto TV Dramas Coreanos, K-Drama, Rakuten Viki, AsianCrush e outros, só na categoria Doramas. Testa o sinal antes de adicionar, como sempre",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 172,
@@ -71,13 +78,6 @@
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.98.apk",
       "status": "antiga",
       "notes": "✂️ Botão Novo corte removido da home: a caixa de colar o link já fica aberta e colar já baixa sozinho"
-    },
-    {
-      "versionCode": 164,
-      "versionName": "1.48.97",
-      "status": "antiga",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.97.apk",
-      "notes": "✨ Home nova no estilo que você mandou: saudação grande, barra de colar o link e grade limpa — e colou o link, já começa a baixar sozinho, sem precisar tocar em Baixar"
     }
   ]
 }
