@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 172,
-    "versionName": "1.48.105",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.105.apk",
-    "notes": "🔥 Popup Vídeo pronto novo: bolinha de fogo com ✓, título limpo na caixinha com os dados da exportação (ex.: 9x16 · 1080p · 30fps), botão grande COMPARTILHAR em laranja e Depois discreto — sem aquele textão de caminho Movies/App_sim/... com sufixo repetido. Vale terminando na home ou no editor, no tema claro ou escuro"
+    "versionCode": 173,
+    "versionName": "1.48.106",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.106.apk",
+    "notes": "🎎 Doramas agora acha canal de verdade: as listas do Brasil e de Portugal não tinham nenhum canal de dorama, então a busca passou a pegar também as listas públicas de Séries e Entretenimento — entram Pluto TV Dramas Coreanos, K-Drama, Rakuten Viki, AsianCrush e outros, só na categoria Doramas. Testa o sinal antes de adicionar, como sempre"
   },
   "versoes": [
+    {
+      "versionCode": 173,
+      "versionName": "1.48.106",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.106.apk",
+      "notes": "🎎 Doramas agora acha canal de verdade: as listas do Brasil e de Portugal não tinham nenhum canal de dorama, então a busca passou a pegar também as listas públicas de Séries e Entretenimento — entram Pluto TV Dramas Coreanos, K-Drama, Rakuten Viki, AsianCrush e outros, só na categoria Doramas. Testa o sinal antes de adicionar, como sempre",
+      "status": "teste"
+    },
     {
       "versionCode": 172,
       "versionName": "1.48.105",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.105.apk",
       "notes": "🔥 Popup Vídeo pronto novo: bolinha de fogo com ✓, título limpo na caixinha com os dados da exportação (ex.: 9x16 · 1080p · 30fps), botão grande COMPARTILHAR em laranja e Depois discreto — sem aquele textão de caminho Movies/App_sim/... com sufixo repetido. Vale terminando na home ou no editor, no tema claro ou escuro",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 171,
@@ -71,13 +78,6 @@
       "status": "antiga",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.97.apk",
       "notes": "✨ Home nova no estilo que você mandou: saudação grande, barra de colar o link e grade limpa — e colou o link, já começa a baixar sozinho, sem precisar tocar em Baixar"
-    },
-    {
-      "versionCode": 163,
-      "versionName": "1.48.96",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.96.apk",
-      "status": "antiga",
-      "notes": "🚀 Página Versões corrigida: a lista busca sempre a versão mais nova (sem cache escondendo a beta), no topo mostra em qual versão você está com selo e botão pra baixar a beta nova, e antiga nunca mais aparece como liberada pra todos"
     }
   ]
 }
