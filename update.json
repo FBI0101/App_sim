@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 170,
-    "versionName": "1.48.103",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.103.apk",
-    "notes": "🎨 Temas grátis pra todo mundo: Black, Turquesa e Azul liberados pra qualquer pessoa, logado ou deslogado, sem comprar nem gastar moedas — é só tocar e usar na tela de Modelos ou na Cor do app"
+    "versionCode": 171,
+    "versionName": "1.48.104",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.104.apk",
+    "notes": "🔥 Exportando em segundo plano virou mini barra fina no topo: voltou do editor pra home (ou tá na Loja, perfil, sagas ou baixados), a pílula discreta embaixo da barra do app mostra a bolinha de fogo e o % real até terminar — sem aquele texto cortado embaixo. No editor continua a barra grande de sempre, sem duplicar; se der erro, avisa curto na mini barra e some sozinha\n🔥 Aviso de atualização sozinho: versão nova aparece ao abrir o app e ao voltar pra home, sem precisar clicar em Verificar atualizações — só a versão, com Atualizar/Agora não; dispensou, só volta a avisar na próxima abertura"
   },
   "versoes": [
+    {
+      "versionCode": 171,
+      "versionName": "1.48.104",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.104.apk",
+      "notes": "🔥 Exportando em segundo plano virou mini barra fina no topo: voltou do editor pra home (ou tá na Loja, perfil, sagas ou baixados), a pílula discreta embaixo da barra do app mostra a bolinha de fogo e o % real até terminar — sem aquele texto cortado embaixo. No editor continua a barra grande de sempre, sem duplicar; se der erro, avisa curto na mini barra e some sozinha\n🔥 Aviso de atualização sozinho: versão nova aparece ao abrir o app e ao voltar pra home, sem precisar clicar em Verificar atualizações — só a versão, com Atualizar/Agora não; dispensou, só volta a avisar na próxima abertura",
+      "status": "teste"
+    },
     {
       "versionCode": 170,
       "versionName": "1.48.103",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.103.apk",
       "notes": "🎨 Temas grátis pra todo mundo: Black, Turquesa e Azul liberados pra qualquer pessoa, logado ou deslogado, sem comprar nem gastar moedas — é só tocar e usar na tela de Modelos ou na Cor do app",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 169,
@@ -71,12 +78,6 @@
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.95.apk",
       "status": "antiga",
       "notes": "✨ Home com acabamento Material: cada coisa continua no mesmo lugar — só sombra suave nos cartões, cantos consistentes e ripple ao tocar (cabeçalho, Moedas/Hoje/Amigos, atalhos, Novo corte e barra inferior)"
-    },
-    {
-      "versionCode": 161,
-      "versionName": "1.48.94",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.94.apk",
-      "status": "antiga"
     }
   ]
 }
