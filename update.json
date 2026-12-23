@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 168,
-    "versionName": "1.48.101",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.101.apk",
-    "notes": "🎨 Contraste dos temas corrigido: Turquesa e Azul claros de verdade (cartão branco, texto escuro, títulos visíveis) e Black escuro com texto claro — a repintura pintava a máscara do cartão e ele ficava escuro com texto escuro por cima"
+    "versionCode": 169,
+    "versionName": "1.48.102",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.102.apk",
+    "notes": "🎨 Cor do app nos três pontos: o menu ⋮ da home ganhou \"🎨 Cor do app\" abrindo o seletor de cores e temas direto, sem precisar ir ao dashboard"
   },
   "versoes": [
+    {
+      "versionCode": 169,
+      "versionName": "1.48.102",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.102.apk",
+      "notes": "🎨 Cor do app nos três pontos: o menu ⋮ da home ganhou \"🎨 Cor do app\" abrindo o seletor de cores e temas direto, sem precisar ir ao dashboard",
+      "status": "teste"
+    },
     {
       "versionCode": 168,
       "versionName": "1.48.101",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.101.apk",
       "notes": "🎨 Contraste dos temas corrigido: Turquesa e Azul claros de verdade (cartão branco, texto escuro, títulos visíveis) e Black escuro com texto claro — a repintura pintava a máscara do cartão e ele ficava escuro com texto escuro por cima",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 167,
@@ -69,13 +76,6 @@
       "versionName": "1.48.93",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.93.apk",
       "status": "antiga"
-    },
-    {
-      "versionCode": 159,
-      "versionName": "1.48.92",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.92.apk",
-      "status": "antiga",
-      "notes": "🪙 Loja de moedas: Minhas moedas agora é só saldo + pacotes pra comprar (30 moedas R$ 1,99 · 90 R$ 4,99 · 200 R$ 9,99 · 450 R$ 19,99 · 1.200 R$ 49,99 · 2.600 R$ 99,99) — saíram Comprar templates, Loja de Itens, Histórico e Convite dessa página; na home, Loja abre os pacotes de moedas e templates/Loja de Itens ficam no dashboard. Pagamento via Pix em breve (ainda não cobra nem credita) e moeda comprada não some à meia-noite\n✨ Efeitos sem crédito: Ultra HD, 8K, 4K, Beleza, Ultra nitidez e os efeitos da Loja ficaram grátis pra usar — legenda e narração também não cobram; só exportar gasta 🪙1\n🖼️ Fundo da marca no template corrigido: com Fofoca ou Faixa no meio, o fundo escolhido (marca ou galeria) agora aparece de verdade na prévia e no vídeo exportado — no topo/rodapé do fofoca e em volta da caixa e embaixo da faixa; cancelar a galeria do fundo não dá erro nem troca o fundo\n☁️ Templates na nuvem: no Layout, do lado de Salvar layout entrou o botão ☁️ Nuvem — sobe seus layouts salvos pra sua conta (só você vê, com a imagem de fundo junto), baixa em outro aparelho, apaga da nuvem e tem Subir todos; o que já está na nuvem ganha selo ☁️ na miniatura\n🎚️ Aba Filtros corrigida: em Predefinições | Filtros | Ajustar | Qualidade do vídeo, tocar em Filtros agora acende a aba Filtros no gradiente (antes o conteúdo trocava, mas o destaque ficava no Ajustar) — vale abrindo pelo Efeitos e tocando na aba já nos filtros\n🎨 Fundos da marca novos: Notícias azul recriado + 10 fundos degradê (uma cor em cima descendo pra outra embaixo) em Fundo → Planos de fundo da marca e no Criar template, cada um com prévia e nome — Azul profundo, Vermelho urgente, Laranja alerta, Roxo neon, Verde esporte, Preto premium, Rosa fofoca, Azul gelo, Dourado luxo e Turquesa tech\n🖼️ Galeria do fundo corrigida: Imagem da galeria agora abre a galeria de verdade e acha qualquer imagem (WEBP, HEIC, PNG, JPEG) — antes o seletor só mostrava PNG/JPEG e o background não aparecia\n🔐 Palavra secreta visível: nas Configurações agora mostra 🟢 Palavra secreta ativa ou 🔴 não ativa, sem mostrar a palavra\n🗂️ Atalhos do dashboard enxutos: saíram Home, Perfis, Top editores e Mais opções; e o texto do nível não fala mais em bônus de moedas\n🎁 Check-in da home corrigido: tocar no cartão abre direto a página do check-in diário, sem cair no perfil — deslogado entra/cria conta e cai no check-in, voltar retorna pra home\n↻ Puxar pra atualizar na home: puxa a tela principal pra baixo no topo e solta — recarrega moedas/conta, cartões, Recentes, editores/amigos online, Em alta, visitados e comprados da loja\n⏺ Gravador em segundo plano corrigido: minimizar gravando vai pra janelinha PiP com o player vivo e o recorte seguindo a janela (antes capturava a outra tela); sem janelinha, para e salva em vez de gravar errado\n🔐 Recuperação de senha nas Configurações: defina um nome secreto + 2 números finais e, se esquecer a senha, redefina na tela de entrar com eles, sem depender do código do e-mail\n▶ Exportar deslogado com marca: sem conta, o app avisa “Você não está logado. O vídeo vai sair com marca d'água do App_sim” com Entrar / Exportar assim — exportando assim, a pílula ▶ App_sim sai queimada no canto do vídeo (também na saga e no Sem layout) e não gasta moeda; logado, exportar segue gastando 🪙1 e sai sem a marca do app\n🪙 Exportar corrigido: acabou o erro “custa Array” — exportar e criar saga gastam 1 moeda por vídeo, com o número certo na tela\n🪙 Moedas auditadas: só ganha 10 do dia + 10 do check-in; só exportar gasta 1 — legenda, narração, saga, template e efeito não cobram a mais\n⏺ Gravador da TV em segundo plano: voltar/minimizar não para a gravação; a notificação volta pra TV e tem Pausar/Continuar e Parar salvando no editor\n🎚️ Ajustar: aba e item selecionados bem visíveis, no gradiente do tema e com borda\n📅 Check-in no perfil corrigido: +10 todo dia e saldo atualizado na hora\n👥 Sem login, sem editores: a faixa de editores some da tela principal\n🪙 Moedas do dia: começa com 10, check-in +10 (total 20 no dia) e cada exportação gasta 1 — nada mais ganha moedas; comprar moedas na loja fica pra depois\n🎬 Abrir um vídeo agora abre neutro: sem barra do áudio e sem faixa de áudio do vídeo anterior\n🎬 Recentes com etiqueta: cada cartão mostra ⬇ Baixado ou ✨ Exportado na miniatura, pra saber de onde o vídeo veio\n🎵 Áudio extraído seleciona no clique: tocar no bloco da onda já marca o áudio e troca a barra de baixo para Dividir, Duplicar, Volume e Excluir — mesmo se o dedo mexer um pouco ao clicar\n✨ Efeitos limpos ao segurar: segurando na prévia para ver o antes e o depois, as linhas guia não aparecem mais poluindo a tela — fica só o antes e o depois; as linhas aparecem movendo objeto e editando texto, para alinhar\n🎵 Menu do áudio extraído embaixo, igual ao texto: clicar no bloco verde troca a barra de baixo para Dividir, Duplicar, Volume e Excluir — sem popup na tela\n✂️ Cortar vídeo corrigido: arrastar o vídeo cortado no template acompanha o dedo na escala certa, a pinça na tela de recorte move o retângulo junto e voltar do Redimensionar confirma o corte\n🎵 Sincronia do trecho corrigida pelo início real dos segmentos: o áudio baixado de um trecho do meio do vídeo não entra mais adiantado nem atrasado em relação à boca de quem fala\n🎵 Sincronia do download corrigida de verdade: o vídeo baixado não perde mais os primeiros segundos ao juntar com o áudio — vale vídeo inteiro, trecho, progressivo e gravação da TV\n🟢 Amigos online mostram onde a pessoa está: editando, nas mensagens, na TV ao vivo, no navegador, no perfil e mais"
     }
   ]
 }
