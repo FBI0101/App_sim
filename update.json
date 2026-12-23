@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 171,
-    "versionName": "1.48.104",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.104.apk",
-    "notes": "🔥 Exportando em segundo plano virou mini barra fina no topo: voltou do editor pra home (ou tá na Loja, perfil, sagas ou baixados), a pílula discreta embaixo da barra do app mostra a bolinha de fogo e o % real até terminar — sem aquele texto cortado embaixo. No editor continua a barra grande de sempre, sem duplicar; se der erro, avisa curto na mini barra e some sozinha\n🔥 Aviso de atualização sozinho: versão nova aparece ao abrir o app e ao voltar pra home, sem precisar clicar em Verificar atualizações — só a versão, com Atualizar/Agora não; dispensou, só volta a avisar na próxima abertura"
+    "versionCode": 172,
+    "versionName": "1.48.105",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.105.apk",
+    "notes": "🔥 Popup Vídeo pronto novo: bolinha de fogo com ✓, título limpo na caixinha com os dados da exportação (ex.: 9x16 · 1080p · 30fps), botão grande COMPARTILHAR em laranja e Depois discreto — sem aquele textão de caminho Movies/App_sim/... com sufixo repetido. Vale terminando na home ou no editor, no tema claro ou escuro"
   },
   "versoes": [
+    {
+      "versionCode": 172,
+      "versionName": "1.48.105",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.105.apk",
+      "notes": "🔥 Popup Vídeo pronto novo: bolinha de fogo com ✓, título limpo na caixinha com os dados da exportação (ex.: 9x16 · 1080p · 30fps), botão grande COMPARTILHAR em laranja e Depois discreto — sem aquele textão de caminho Movies/App_sim/... com sufixo repetido. Vale terminando na home ou no editor, no tema claro ou escuro",
+      "status": "teste"
+    },
     {
       "versionCode": 171,
       "versionName": "1.48.104",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.104.apk",
       "notes": "🔥 Exportando em segundo plano virou mini barra fina no topo: voltou do editor pra home (ou tá na Loja, perfil, sagas ou baixados), a pílula discreta embaixo da barra do app mostra a bolinha de fogo e o % real até terminar — sem aquele texto cortado embaixo. No editor continua a barra grande de sempre, sem duplicar; se der erro, avisa curto na mini barra e some sozinha\n🔥 Aviso de atualização sozinho: versão nova aparece ao abrir o app e ao voltar pra home, sem precisar clicar em Verificar atualizações — só a versão, com Atualizar/Agora não; dispensou, só volta a avisar na próxima abertura",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 170,
@@ -71,13 +78,6 @@
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.96.apk",
       "status": "antiga",
       "notes": "🚀 Página Versões corrigida: a lista busca sempre a versão mais nova (sem cache escondendo a beta), no topo mostra em qual versão você está com selo e botão pra baixar a beta nova, e antiga nunca mais aparece como liberada pra todos"
-    },
-    {
-      "versionCode": 162,
-      "versionName": "1.48.95",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.95.apk",
-      "status": "antiga",
-      "notes": "✨ Home com acabamento Material: cada coisa continua no mesmo lugar — só sombra suave nos cartões, cantos consistentes e ripple ao tocar (cabeçalho, Moedas/Hoje/Amigos, atalhos, Novo corte e barra inferior)"
     }
   ]
 }
