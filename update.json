@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 169,
-    "versionName": "1.48.102",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.102.apk",
-    "notes": "🎨 Cor do app nos três pontos: o menu ⋮ da home ganhou \"🎨 Cor do app\" abrindo o seletor de cores e temas direto, sem precisar ir ao dashboard"
+    "versionCode": 170,
+    "versionName": "1.48.103",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.103.apk",
+    "notes": "🎨 Temas grátis pra todo mundo: Black, Turquesa e Azul liberados pra qualquer pessoa, logado ou deslogado, sem comprar nem gastar moedas — é só tocar e usar na tela de Modelos ou na Cor do app"
   },
   "versoes": [
+    {
+      "versionCode": 170,
+      "versionName": "1.48.103",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.103.apk",
+      "notes": "🎨 Temas grátis pra todo mundo: Black, Turquesa e Azul liberados pra qualquer pessoa, logado ou deslogado, sem comprar nem gastar moedas — é só tocar e usar na tela de Modelos ou na Cor do app",
+      "status": "teste"
+    },
     {
       "versionCode": 169,
       "versionName": "1.48.102",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.102.apk",
       "notes": "🎨 Cor do app nos três pontos: o menu ⋮ da home ganhou \"🎨 Cor do app\" abrindo o seletor de cores e temas direto, sem precisar ir ao dashboard",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 168,
@@ -69,12 +76,6 @@
       "versionCode": 161,
       "versionName": "1.48.94",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.94.apk",
-      "status": "antiga"
-    },
-    {
-      "versionCode": 160,
-      "versionName": "1.48.93",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.93.apk",
       "status": "antiga"
     }
   ]
