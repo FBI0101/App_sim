@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
   "teste": {
-    "versionCode": 176,
-    "versionName": "1.48.109",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.109.apk",
-    "notes": "📺 TV ao vivo: o selo ● NO AR some depois de 5 segundos e volta ao trocar de canal; 🔔 nos cartões A seguir e Mais tarde pra avisar 2 minutos antes do programa começar (toca de novo pra cancelar)"
+    "versionCode": 177,
+    "versionName": "1.48.110",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.110.apk",
+    "notes": "🎙️ Gravação da TV com áudio sincronizado: a voz saía adiantada em relação à imagem pelo tempo de montar a gravação — agora áudio e vídeo usam o mesmo relógio, e se o aparelho perder amostras no meio, o áudio re-ancora sem atrasar pra sempre"
   },
   "versoes": [
+    {
+      "versionCode": 177,
+      "versionName": "1.48.110",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.110.apk",
+      "notes": "🎙️ Gravação da TV com áudio sincronizado: a voz saía adiantada em relação à imagem pelo tempo de montar a gravação — agora áudio e vídeo usam o mesmo relógio, e se o aparelho perder amostras no meio, o áudio re-ancora sem atrasar pra sempre",
+      "status": "teste"
+    },
     {
       "versionCode": 176,
       "versionName": "1.48.109",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.109.apk",
       "notes": "📺 TV ao vivo: o selo ● NO AR some depois de 5 segundos e volta ao trocar de canal; 🔔 nos cartões A seguir e Mais tarde pra avisar 2 minutos antes do programa começar (toca de novo pra cancelar)",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 175,
@@ -71,12 +78,6 @@
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.101.apk",
       "notes": "🎨 Contraste dos temas corrigido: Turquesa e Azul claros de verdade (cartão branco, texto escuro, títulos visíveis) e Black escuro com texto claro — a repintura pintava a máscara do cartão e ele ficava escuro com texto escuro por cima",
       "status": "antiga"
-    },
-    {
-      "versionCode": 167,
-      "versionName": "1.48.100",
-      "status": "antiga",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.100.apk"
     }
   ]
 }
