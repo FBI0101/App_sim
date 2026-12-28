@@ -1,21 +1,28 @@
 {
-  "versionCode": 166,
-  "versionName": "1.48.99",
+  "versionCode": 183,
+  "versionName": "1.48.116",
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
-  "notes": "🎨 Temas vendáveis na Loja de Itens (aba Temas): Black, Turquesa e Azul por 🪙100 moedas cada, uma vez só — tema muda o app todo (home, editor, loja, perfil e dashboard), com prévia de cada um; Roxo continua o padrão grátis e as cores de sempre continuam grátis. Admin usa todos sem gastar pra testar. A compra só debita quando o servidor confirmar; sem saldo, avisa e leva pra loja de moedas\n👁️ Olho na palavra secreta (Configurações): os campos nome secreto, 2 números e senha atual ganharam olho pra mostrar/esconder o digitado; com os campos vazios, o olho mostra a palavra salva neste aparelho depois de confirmar a senha atual — o servidor continua guardando só o código dela, nunca a palavra",
+  "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
   "teste": {
-    "versionCode": 183,
-    "versionName": "1.48.116",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.116.apk",
-    "notes": "🎬 Exportação corrigida de verdade: o modo seguro e a normalização da fonte agora rodam em todos os erros do aparelho (antes alguns erros morriam na primeira tentativa). Se ainda travar, exporta simplificado pra sair. 🪙 Exportação que falhar devolve a moeda com estorno garantido (tenta de novo até o servidor confirmar)"
+    "versionCode": 184,
+    "versionName": "1.48.117",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.117.apk",
+    "notes": "✨ Gravador da TV com nitidez: ⚙️ do gravador → Nitidez Ligada grava já com filtro de nitidez (escolha lembrada; desligada grava como antes)"
   },
   "versoes": [
+    {
+      "versionCode": 184,
+      "versionName": "1.48.117",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.117.apk",
+      "notes": "✨ Gravador da TV com nitidez: ⚙️ do gravador → Nitidez Ligada grava já com filtro de nitidez (escolha lembrada; desligada grava como antes)",
+      "status": "teste"
+    },
     {
       "versionCode": 183,
       "versionName": "1.48.116",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.116.apk",
-      "notes": "🎬 Exportação corrigida de verdade: o modo seguro e a normalização da fonte agora rodam em todos os erros do aparelho (antes alguns erros morriam na primeira tentativa). Se ainda travar, exporta simplificado pra sair. 🪙 Exportação que falhar devolve a moeda com estorno garantido (tenta de novo até o servidor confirmar)",
-      "status": "teste"
+      "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
+      "status": "liberada"
     },
     {
       "versionCode": 182,
@@ -70,13 +77,6 @@
       "versionCode": 175,
       "versionName": "1.48.108",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.108.apk",
-      "status": "antiga"
-    },
-    {
-      "versionCode": 174,
-      "versionName": "1.48.107",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.107.apk",
-      "notes": "🎎 Doramas ganhou o K-Vibe 🇧🇷: canal coreano da LG Channels Brasil, dublado em português e com legenda em português — aparece na busca de canais, na categoria Doramas. Testa o sinal antes de adicionar, como sempre; na TV, a legenda em português é escolhida sozinha",
       "status": "antiga"
     }
   ]
