@@ -4,18 +4,24 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
   "teste": {
-    "versionCode": 187,
-    "versionName": "1.48.120",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.120.apk",
-    "notes": "👁️ Aba BBB27 no 🔥 Em alta agora, perto de Política: manchetes reais do BBB 27; as 4 abas ficam numa linha própria pra caber inteiras"
+    "versionCode": 188,
+    "versionName": "1.48.121",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.121.apk",
+    "notes": "🔍 Diminuir vídeo: slider novo embaixo do Zoom pra encolher o vídeo e ver o fundo em volta, mesmo vertical (até 60% menor); pinça pra fora também diminui, e vale na prévia e no exportado"
   },
   "versoes": [
+    {
+      "versionCode": 188,
+      "versionName": "1.48.121",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.121.apk",
+      "status": "teste"
+    },
     {
       "versionCode": 187,
       "versionName": "1.48.120",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.120.apk",
       "notes": "👁️ Aba BBB27 no 🔥 Em alta agora, perto de Política: manchetes reais do BBB 27; as 4 abas ficam numa linha própria pra caber inteiras",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 186,
@@ -71,13 +77,6 @@
       "versionName": "1.48.112",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.112.apk",
       "notes": "⏪ TV ao vivo: mesmo em canal que não deixa voltar, agora volta até 2 minutos do que você já assistiu (o app guarda no aparelho enquanto assiste). 👀 Amigos: 🟢 online agora ou ⚪ visto há X",
-      "status": "antiga"
-    },
-    {
-      "versionCode": 178,
-      "versionName": "1.48.111",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.111.apk",
-      "notes": "⏪ TV ao vivo: segurar na tela volta (esquerda) e adianta (direita) os segundos enquanto segura, com indicador — até onde o canal guarda; adiantar até a ponta volta pro ao vivo. ✏️ Nome novo: App Sim Editor",
       "status": "antiga"
     }
   ]
