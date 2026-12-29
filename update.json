@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
   "teste": {
-    "versionCode": 185,
-    "versionName": "1.48.118",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.118.apk",
-    "notes": "🏛️ Categoria Política no 🔥 Em alta agora: aba nova entre Notícias e X, só manchetes de política do Brasil"
+    "versionCode": 186,
+    "versionName": "1.48.119",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.119.apk",
+    "notes": "🏛️ Aba Política agora fica marcada ao tocar (seleção acompanha o conteúdo e fica salva) e botões Notícias/Política/X um pouco maiores"
   },
   "versoes": [
+    {
+      "versionCode": 186,
+      "versionName": "1.48.119",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.119.apk",
+      "notes": "🏛️ Aba Política agora fica marcada ao tocar (seleção acompanha o conteúdo e fica salva) e botões Notícias/Política/X um pouco maiores",
+      "status": "teste"
+    },
     {
       "versionCode": 185,
       "versionName": "1.48.118",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.118.apk",
       "notes": "🏛️ Categoria Política no 🔥 Em alta agora: aba nova entre Notícias e X, só manchetes de política do Brasil",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 184,
@@ -71,13 +78,6 @@
       "versionName": "1.48.110",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.110.apk",
       "notes": "🎙️ Gravação da TV com áudio sincronizado: a voz saía adiantada em relação à imagem pelo tempo de montar a gravação — agora áudio e vídeo usam o mesmo relógio, e se o aparelho perder amostras no meio, o áudio re-ancora sem atrasar pra sempre",
-      "status": "antiga"
-    },
-    {
-      "versionCode": 176,
-      "versionName": "1.48.109",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.109.apk",
-      "notes": "📺 TV ao vivo: o selo ● NO AR some depois de 5 segundos e volta ao trocar de canal; 🔔 nos cartões A seguir e Mais tarde pra avisar 2 minutos antes do programa começar (toca de novo pra cancelar)",
       "status": "antiga"
     }
   ]
