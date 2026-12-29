@@ -1,20 +1,14 @@
 {
-  "versionCode": 183,
-  "versionName": "1.48.116",
+  "versionCode": 188,
+  "versionName": "1.48.121",
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
-  "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
-  "teste": {
-    "versionCode": 188,
-    "versionName": "1.48.121",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.121.apk",
-    "notes": "🔍 Diminuir vídeo: slider novo embaixo do Zoom pra encolher o vídeo e ver o fundo em volta, mesmo vertical (até 60% menor); pinça pra fora também diminui, e vale na prévia e no exportado"
-  },
+  "notes": "🔍 Diminuir vídeo: slider novo embaixo do Zoom pra encolher o vídeo e ver o fundo em volta, mesmo vertical (até 60% menor); pinça pra fora também diminui, e vale na prévia e no exportado",
   "versoes": [
     {
       "versionCode": 188,
       "versionName": "1.48.121",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.121.apk",
-      "status": "teste"
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
+      "status": "liberada"
     },
     {
       "versionCode": 187,
@@ -49,7 +43,7 @@
       "versionName": "1.48.116",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.116.apk",
       "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
-      "status": "liberada"
+      "status": "antiga"
     },
     {
       "versionCode": 182,
