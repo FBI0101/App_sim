@@ -4,18 +4,25 @@
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
   "notes": "⬇️ Download inteiro rápido (em pedaços, igual ao trecho) e caixa nova: Baixar em 1080p se disponível\n🎬 Exportação corrigida: modo seguro de verdade e, se travar, exporta simplificado pra sair; exportação que falhar devolve a moeda\n⏪ TV ao vivo volta até 2 minutos do que você já assistiu, segurar na tela volta/adianta, 🎥 gravador da TV em 4K e 🔔 aviso 2 min antes do programa\n👀 Amigos com 🟢 online agora / ⚪ visto há X · ✏️ Nome novo: App Sim Editor",
   "teste": {
-    "versionCode": 184,
-    "versionName": "1.48.117",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.117.apk",
-    "notes": "✨ Gravador da TV com nitidez: ⚙️ do gravador → Nitidez Ligada grava já com filtro de nitidez (escolha lembrada; desligada grava como antes)"
+    "versionCode": 185,
+    "versionName": "1.48.118",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.118.apk",
+    "notes": "🏛️ Categoria Política no 🔥 Em alta agora: aba nova entre Notícias e X, só manchetes de política do Brasil"
   },
   "versoes": [
+    {
+      "versionCode": 185,
+      "versionName": "1.48.118",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.118.apk",
+      "notes": "🏛️ Categoria Política no 🔥 Em alta agora: aba nova entre Notícias e X, só manchetes de política do Brasil",
+      "status": "teste"
+    },
     {
       "versionCode": 184,
       "versionName": "1.48.117",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.117.apk",
       "notes": "✨ Gravador da TV com nitidez: ⚙️ do gravador → Nitidez Ligada grava já com filtro de nitidez (escolha lembrada; desligada grava como antes)",
-      "status": "teste"
+      "status": "antiga"
     },
     {
       "versionCode": 183,
@@ -71,12 +78,6 @@
       "versionName": "1.48.109",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.109.apk",
       "notes": "📺 TV ao vivo: o selo ● NO AR some depois de 5 segundos e volta ao trocar de canal; 🔔 nos cartões A seguir e Mais tarde pra avisar 2 minutos antes do programa começar (toca de novo pra cancelar)",
-      "status": "antiga"
-    },
-    {
-      "versionCode": 175,
-      "versionName": "1.48.108",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.108.apk",
       "status": "antiga"
     }
   ]
