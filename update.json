@@ -5,6 +5,12 @@
   "notes": "🛟 Exportação: último recurso simplificado agora roda também com fundo em cor (antes caía direto no erro) e, se ainda falhar, modo puro sem título/som pra sair vídeo em vez de erro",
   "versoes": [
     {
+      "versionCode": 190,
+      "versionName": "1.48.123",
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.123.apk",
+      "status": "teste"
+    },
+    {
       "versionCode": 189,
       "versionName": "1.48.122",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
@@ -64,13 +70,12 @@
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.114.apk",
       "notes": "⬇️ Download inteiro corrigido: baixa em pedaços igual ao trecho (vídeo de 40s não demora nem dá erro). ☑️ Caixa nova: Baixar em 1080p se disponível (sem 1080 cai pra melhor até 720; qualidade real aparece ao baixar)",
       "status": "antiga"
-    },
-    {
-      "versionCode": 180,
-      "versionName": "1.48.113",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.113.apk",
-      "notes": "🎥 Gravador da TV em 4K: ⚙️ → Qualidade 4K grava a tela em 3840x2160 a 30 fps (máximo do aparelho em 4K); escolha fica salva",
-      "status": "antiga"
     }
-  ]
+  ],
+  "teste": {
+    "versionCode": 190,
+    "versionName": "1.48.123",
+    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.123.apk",
+    "notes": "✂️ Cortar: cantos pegam até no preto em volta, estado do recorte na tela e botão ✓ Aplicar recorte grande · 👥 Lista do admin mostra a versão de cada usuário + última entrada"
+  }
 }
