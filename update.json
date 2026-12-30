@@ -1,20 +1,20 @@
 {
-  "versionCode": 188,
-  "versionName": "1.48.121",
+  "versionCode": 189,
+  "versionName": "1.48.122",
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
-  "notes": "🔍 Diminuir vídeo: slider novo embaixo do Zoom pra encolher o vídeo e ver o fundo em volta, mesmo vertical (até 60% menor); pinça pra fora também diminui, e vale na prévia e no exportado",
+  "notes": "🛟 Exportação: último recurso simplificado agora roda também com fundo em cor (antes caía direto no erro) e, se ainda falhar, modo puro sem título/som pra sair vídeo em vez de erro",
   "versoes": [
     {
       "versionCode": 189,
       "versionName": "1.48.122",
-      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.122.apk",
-      "status": "teste"
+      "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
+      "status": "liberada"
     },
     {
       "versionCode": 188,
       "versionName": "1.48.121",
       "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim.apk",
-      "status": "liberada"
+      "status": "antiga"
     },
     {
       "versionCode": 187,
@@ -72,11 +72,5 @@
       "notes": "🎥 Gravador da TV em 4K: ⚙️ → Qualidade 4K grava a tela em 3840x2160 a 30 fps (máximo do aparelho em 4K); escolha fica salva",
       "status": "antiga"
     }
-  ],
-  "teste": {
-    "versionCode": 189,
-    "versionName": "1.48.122",
-    "apkUrl": "https://raw.githubusercontent.com/FBI0101/App_sim/main/App_sim-v1.48.122.apk",
-    "notes": "🛟 Exportação: último recurso simplificado agora roda também com fundo em cor (antes caía direto no erro) e, se ainda falhar, modo puro sem título/som pra sair vídeo em vez de erro"
-  }
+  ]
 }
